@@ -10,7 +10,7 @@ class NumberDisplay extends StatefulWidget {
 }
 
 class _NumberDisplayState extends State<NumberDisplay> {
-  int numViewed = 7;
+  int numViewed = 0;
 
   void showNumber() {
     setState(() {
